@@ -10,3 +10,4 @@ En primer lugar nos bajamos el programa Putty de su sitio web.
 
 ![](http://grabilla.com/0620a-6ab13449-7694-4fbb-aca3-35801aef5da7.png)
 
+![](http://grabilla.com/0620a-6ab13449-7694-4fbb-aca3-35801aef5da7.png)
